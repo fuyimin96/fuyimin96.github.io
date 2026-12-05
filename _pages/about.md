@@ -117,7 +117,7 @@ Collaborative Learning of Scattering and Deep Features for SAR Target Recognitio
   
 Incomplete Continual Multi-view Clustering with Similarity Reconstruction and Incremental Augmented Anchor Graph Learning. IEEE Transactions on Multimedia, 2026.
 
-Baicheng Pan, Michael K. Ng*<sup>*</sup>*, Aiping Lu, **Yimin Fu<sup>*</sup>**, Hangjun Che
+Baicheng Pan, Michael K. Ng*<sup>*</sup>*, Aiping Lu, **Yimin Fu<sup>*</sup>**, Hangjun Che.
 
 </div>
 </div>
@@ -127,7 +127,7 @@ Baicheng Pan, Michael K. Ng*<sup>*</sup>*, Aiping Lu, **Yimin Fu<sup>*</sup>**, 
   
 Adaptive Cross-Sequence Attention with Patient Geometry Encoding for Precise MRI Lumbar Disease Diagnosis. Expert Systems with Applications, 2026. [[Paper](https://www.sciencedirect.com/science/article/pii/S0957417426032100)]
 
-Zheng Lian, **Yimin Fu<sup>*</sup>**, Peiyuan Ma, Jialin Lyu, Xuexiao Ma*<sup>*</sup>*, Zhunga Liu, Michael K. Ng.
+Zheng Lian, **Yimin Fu**<sup>&#42;</sup>, Peiyuan Ma, Jialin Lyu, Xuexiao Ma<sup>&#42;</sup>, Zhunga Liu, Michael K. Ng.
 
 </div>
 </div>
