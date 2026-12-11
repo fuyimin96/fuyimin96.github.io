@@ -51,6 +51,15 @@ Starting in 2025, I joined Hong Kong Baptist University (HKBU) as a postdoctoral
 
 
 # 💡 Preprints
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='../images/irstd-agent.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets. arXiv, 2026. [[Preprint](https://arxiv.org/abs/2612.16212)] [[Code](https://github.com/fuyimin96/IRSTD-Agent)]
+
+**Yimin Fu**, Songbo Wang, Baicheng Pan, Shangke Ouyang, Zhunga Liu, Michael K. Ng.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='../images/GeoThreat.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
