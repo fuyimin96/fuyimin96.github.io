@@ -90,15 +90,17 @@ Prompt and Refinement: Asymmetric Mutual Learning for Infrared Small Target Dete
 </div>
 </div>
 
+<!--
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='../images/c-vpt.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-  
+
 Conditional Visual Prompt Tuning for Adversarially Robust Zero-Shot Remote Sensing Image Classification with Vision-Language Models. 2026. [[Code](https://github.com/fuyimin96/C-VPT)]
 
 **Yimin Fu**, Yuefeng Bai, Shangke Ouyang, Baicheng Pan, Liping Jing, Zhunga Liu, Michael K. Ng.
 
 </div>
 </div>
+-->
 
 # 📝 Selected Publications 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><img src='../images/LG-MoSE.png' alt="sym" width="100%"></div></div>
