@@ -25,6 +25,7 @@ Starting in 2025, I joined Hong Kong Baptist University (HKBU) as a postdoctoral
 <div class="news-wrapper" markdown="1">
 
 - *2026.12*: &nbsp;🎉 One paper is accepted to IEEE T-MM.
+- *2026.12*: &nbsp;🎉 One paper is accepted to Neurocomputing.
 - *2026.11*: &nbsp;🎉 One paper is accepted to IEEE T-MM.
 - *2026.09*: &nbsp;🎉 One paper is accepted to ESWA.
 - *2026.07*: &nbsp;🎉 One paper is accepted to IEEE T-CSVT.
