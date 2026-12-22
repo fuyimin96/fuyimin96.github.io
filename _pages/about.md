@@ -72,16 +72,6 @@ GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Mo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='../images/s2cp.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-  
-Rethinking Representations for Cross-Domain Infrared Small Target Detection: A Generalizable Perspective from the Frequency Domain. arXiv, 2026. [[Preprint](https://arxiv.org/abs/2604.01934)] [[Code](https://github.com/fuyimin96/S2CPNet)]
-
-**Yimin Fu**, Songbo Wang, Feiyan Wu, Jialin Lyu, Zhunga Liu, Michael K. Ng.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='../images/istd_nl.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
@@ -105,6 +95,16 @@ Conditional Visual Prompt Tuning for Adversarially Robust Zero-Shot Remote Sensi
 -->
 
 # 📝 Selected Publications 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMM 2027</div><img src='../images/s2cp.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+Rethinking Representations for Cross-Domain Infrared Small Target Detection: A Generalizable Perspective from the Frequency Domain. IEEE Transactions on Multimedia, 2027. [[Paper](https://arxiv.org/abs/2604.01934)] [[Code](https://github.com/fuyimin96/S2CPNet)]
+
+**Yimin Fu**, Songbo Wang, Feiyan Wu, Jialin Lyu, Zhunga Liu, Michael K. Ng.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><img src='../images/LG-MoSE.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
